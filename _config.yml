@@ -1,0 +1,149 @@
+# =============================================================================
+#  Site settings — Andrea Giuseppe Di Francesco
+#  Theme: Minimal Mistakes (https://mmistakes.github.io/minimal-mistakes/)
+#  After editing this file, restart the local server to see the changes.
+# =============================================================================
+
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "air"   # options: default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+
+locale: "en-US"
+title: "Andrea Giuseppe Di Francesco"
+title_separator: "|"
+subtitle: "PhD Student in Data Science"
+name: "Andrea Giuseppe Di Francesco"
+description: "Personal website of Andrea Giuseppe Di Francesco, PhD student in Data Science at Sapienza University of Rome, working on Graph Neural Networks, GraphRAG and retrieval-augmented generation across modalities."
+url: "https://difra100.github.io"
+baseurl: ""
+repository: "difra100/difra100.github.io"
+logo: "/assets/images/agdf-logo.png"
+masthead_title: "Andrea G. Di Francesco"
+breadcrumbs: false
+words_per_minute: 200
+search: true
+search_full_content: true
+
+# Social sharing / SEO
+og_image: "/assets/images/profile.jpg"
+social:
+  type: Person
+  name: "Andrea Giuseppe Di Francesco"
+  links:
+    - "https://github.com/difra100"
+    - "https://www.linkedin.com/in/andrea-giuseppe-di-francesco-a7782221a"
+    - "https://scholar.google.com/citations?user=tOcD-KkAAAAJ"
+
+# Sidebar profile ("author" card shown on the left)
+author:
+  name: "Andrea Giuseppe Di Francesco"
+  avatar: "/assets/images/profile.jpg"
+  bio: "PhD student in Data Science at Sapienza University of Rome. Graph Neural Networks, GraphRAG & retrieval-augmented generation across modalities."
+  location: "Rome, Italy"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:difrancesco@diag.uniroma1.it"
+    - label: "Google Scholar"
+      icon: "ai ai-google-scholar ai-fw"
+      url: "https://scholar.google.com/citations?user=tOcD-KkAAAAJ"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/difra100"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/andrea-giuseppe-di-francesco-a7782221a"
+    - label: "Curriculum Vitae"
+      icon: "fas fa-fw fa-file-pdf"
+      url: "https://drive.google.com/drive/folders/1bImMEvrSVf3ZzZsbmGYvh3yziEUYG09b?usp=sharing"
+
+footer:
+  links:
+    - label: "Google Scholar"
+      icon: "ai ai-google-scholar ai-fw"
+      url: "https://scholar.google.com/citations?user=tOcD-KkAAAAJ"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/difra100"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/andrea-giuseppe-di-francesco-a7782221a"
+
+# Reading files
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - serve.sh
+  - vendor
+  - .bundle
+  - .jekyll-cache
+keep_files:
+  - .git
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "<!--more-->"
+incremental: false
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Collections
+collections:
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+
+# Outputting
+permalink: /news/:year/:month/:title/
+timezone: Europe/Rome
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-include-cache
+  - jekyll-remote-theme
+
+# Defaults
+defaults:
+  # News items (_posts)
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: false
+      comments: false
+      share: true
+      related: false
+      show_date: true
+  # Pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  # Portfolio projects
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      share: true

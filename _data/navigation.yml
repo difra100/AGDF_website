@@ -1,0 +1,16 @@
+# Top navigation bar. Add/remove/reorder entries here.
+main:
+  - title: "About"
+    url: /
+  - title: "News"
+    url: /news/
+  - title: "Publications"
+    url: /publications/
+  - title: "Portfolio"
+    url: /portfolio/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: https://drive.google.com/drive/folders/1bImMEvrSVf3ZzZsbmGYvh3yziEUYG09b?usp=sharing
+  - title: "Contacts"
+    url: /contacts/

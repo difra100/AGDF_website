@@ -1,0 +1,96 @@
+# =============================================================================
+#  Publications. To add a paper, copy an entry and edit it.
+#  "type" must be one of: conference, workshop, journal, preprint
+#  Your name is highlighted automatically.
+# =============================================================================
+
+- type: conference
+  venue: "NeurIPS 2026"
+  year: 2026
+  title: "Differentiable Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation"
+  authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Rishabh Jain"
+  links:
+    - name: "arXiv:2603.07233"
+      url: "https://arxiv.org/abs/2603.07233v3"
+
+- type: conference
+  venue: "AIxIA 2026"
+  year: 2026
+  title: "Cross-Document Neural Re-Ranking via Query-Induced Subgraphs"
+  authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
+  links:
+    - name: "arXiv:2406.11720"
+      url: "https://arxiv.org/abs/2406.11720"
+
+- type: conference
+  venue: "IJCNN 2025"
+  year: 2025
+  title: "Link Prediction with Physics-Inspired Graph Neural Networks"
+  authors: "Andrea Giuseppe Di Francesco, Francesco Caso, Maria Sofia Bucarelli, Fabrizio Silvestri"
+  links:
+    - name: "arXiv:2402.14802"
+      url: "https://arxiv.org/abs/2402.14802"
+    - name: "Code"
+      url: "https://github.com/difra100/Link_Prediction_with_PIGNN_IJCNN"
+
+- type: conference
+  venue: "IJCNN 2025"
+  year: 2025
+  title: "GATSY: Graph Attention Network for Music Artist Similarity"
+  authors: "Andrea Giuseppe Di Francesco, Giuliano Giampietro, Indro Spinelli, Danilo Comminiello"
+  links:
+    - name: "arXiv:2311.00635"
+      url: "https://arxiv.org/abs/2311.00635"
+    - name: "Code"
+      url: "https://github.com/difra100/GATSY-Music_Artist_Similarity"
+
+- type: conference
+  venue: "IJCNN 2025"
+  year: 2025
+  title: "IJCNN 2025 Competition: Learning with Noisy Graph Labels"
+  authors: "Farooq Ahmad Wani, Maria Sofia Bucarelli, Giulia Di Teodoro, Andrea Giuseppe Di Francesco"
+  links:
+    - name: "ResearchGate"
+      url: "https://www.researchgate.net/publication/397634203_IJCNN_2025_Competition_Learning_with_Noisy_Graph_Labels"
+
+- type: workshop
+  venue: "ICLR 2026 Gen² Workshop"
+  year: 2026
+  title: "Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation"
+  authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Pietro Liò"
+  links:
+    - name: "arXiv:2603.07233"
+      url: "https://arxiv.org/abs/2603.07233v1"
+
+- type: workshop
+  venue: "ICLR 2026 Gen² Workshop"
+  year: 2026
+  title: "A Standardized Framework for Evaluating Gene Expression Generative Models"
+  authors: "Andrea Rubbi, Andrea Giuseppe Di Francesco, Mohammad Lotfollahi, Pietro Liò"
+  links:
+    - name: "arXiv:2603.11244"
+      url: "https://arxiv.org/abs/2603.11244"
+
+- type: preprint
+  year: 2026
+  title: "On the Token Collapse Phenomenon in Textual Graph Soft Prompting"
+  authors: "Andrea Giuseppe Di Francesco, Rishabh Jain, Franco Maria Nardini, Nicola Tonellotto, Pietro Liò, Fabrizio Silvestri"
+  links:
+    - name: "arXiv:2610.31572"
+      url: "https://arxiv.org/abs/2610.31572"
+
+- type: preprint
+  year: 2025
+  title: "Early-Exit Graph Neural Networks"
+  authors: "Andrea Giuseppe Di Francesco, Maria Sofia Bucarelli, Franco Maria Nardini, Raffaele Perego, Nicola Tonellotto, Fabrizio Silvestri"
+  links:
+    - name: "arXiv:2505.18088"
+      url: "https://arxiv.org/abs/2505.18088"
+
+- type: preprint
+  year: 2024
+  title: "Robustness of Graph Classification: Failure Modes, Causes, and Noise-Resistant Loss in Graph Neural Networks"
+  authors: "Farooq Ahmad Wani, Maria Sofia Bucarelli, Andrea Giuseppe Di Francesco, Oleksandr Pryymak, Fabrizio Silvestri"
+  links:
+    - name: "arXiv:2412.08419"
+      url: "https://arxiv.org/abs/2412.08419"
