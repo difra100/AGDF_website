@@ -28,7 +28,7 @@ title: "My news title"
 date: 2027-01-15
 ---
 
-Text of the news. ![a photo](/assets/images/news/photo.jpg)
+Text of the news. ![a photo]({{ '/assets/images/news/photo.jpg' | relative_url }})
 ```
 
 **Add a paper:** copy an entry in `_data/publications.yml` and edit it (`type`: conference, workshop, journal or preprint).
