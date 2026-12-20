@@ -1,0 +1,11 @@
+{%- comment -%} Tags + link buttons at the top of a portfolio project page (data from front matter). {%- endcomment -%}
+<div class="proj-meta">
+  <span class="tag">{{ page.date | date: "%b %Y" }}</span>
+  {% if page.venue %}<span class="tag tag--venue">{{ page.venue }}</span>{% endif %}
+  {% if page.role %}<span class="tag tag--role">{{ page.role }}</span>{% endif %}
+  {% for t in page.topics %}<span class="tag">{{ t }}</span>{% endfor %}
+</div>
+{% if page.authors %}<p style="font-size:.85em;color:#b1a7a6;margin-bottom:.6em">{{ page.authors | replace: "Andrea Giuseppe Di Francesco", "<strong>Andrea Giuseppe Di Francesco</strong>" }}</p>{% endif %}
+<div class="proj-links">
+{% for l in page.links %}<a class="btn {% if forloop.first %}btn--primary{% else %}btn--inverse{% endif %}" href="{{ l.url }}"><i class="{{ l.icon | default: 'fas fa-link' }}"></i> {{ l.name }}</a>{% endfor %}
+</div>

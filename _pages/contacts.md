@@ -3,7 +3,7 @@ title: "Contacts"
 permalink: /contacts/
 ---
 
-<img src="/assets/images/headshot.png" alt="Andrea Giuseppe Di Francesco" class="contact-photo">
+<img src="{{ '/assets/images/headshot.png' | relative_url }}" alt="Andrea Giuseppe Di Francesco" class="contact-photo">
 
 Feel free to reach out for collaborations, questions about my work, or just to chat about graphs, RAG and generative models.
 

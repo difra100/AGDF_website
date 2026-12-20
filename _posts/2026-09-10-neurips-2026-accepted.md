@@ -12,4 +12,6 @@ Our experiments showed consistent results across models and tasks. This extended
 
 I'll be in Sydney to present the paper in person!
 
-![Differentiable RAG for predicting cellular responses to gene perturbation](/assets/images/news/neurips-2026-paper.png)
+![Differentiable RAG for predicting cellular responses to gene perturbation]({{ '/assets/images/news/neurips-2026-paper.png' | relative_url }})
+
+[Project page & video]({{ '/portfolio/pt-rag/' | relative_url }}){: .btn .btn--primary} [Code](https://github.com/difra100/PT-RAG_NIPS){: .btn .btn--inverse}

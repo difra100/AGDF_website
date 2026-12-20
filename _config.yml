@@ -5,18 +5,18 @@
 # =============================================================================
 
 remote_theme: "mmistakes/minimal-mistakes@4.26.2"
-minimal_mistakes_skin: "air"   # options: default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+minimal_mistakes_skin: "dark"  # base skin; the dark-red palette is applied on top in assets/css/main.scss
 
 locale: "en-US"
 title: "Andrea Giuseppe Di Francesco"
 title_separator: "|"
-subtitle: "PhD Student in Data Science"
+subtitle: "PhD Student · Applied Scientist Intern @ Amazon"
 name: "Andrea Giuseppe Di Francesco"
 description: "Personal website of Andrea Giuseppe Di Francesco, PhD student in Data Science at Sapienza University of Rome, working on Graph Neural Networks, GraphRAG and retrieval-augmented generation across modalities."
 url: "https://difra100.github.io"
-baseurl: ""
-repository: "difra100/difra100.github.io"
-logo: "/assets/images/agdf-logo.png"
+baseurl: "/AGDF_website"   # the repository name; set to "" if you move the site to difra100.github.io
+repository: "difra100/AGDF_website"
+logo: "/assets/images/agdf-logo.svg"
 masthead_title: "Andrea G. Di Francesco"
 breadcrumbs: false
 words_per_minute: 200
@@ -24,7 +24,7 @@ search: true
 search_full_content: true
 
 # Social sharing / SEO
-og_image: "/assets/images/profile.jpg"
+og_image: "/assets/images/og-card.png"
 social:
   type: Person
   name: "Andrea Giuseppe Di Francesco"
@@ -37,8 +37,8 @@ social:
 author:
   name: "Andrea Giuseppe Di Francesco"
   avatar: "/assets/images/profile.jpg"
-  bio: "PhD student in Data Science at Sapienza University of Rome. Graph Neural Networks, GraphRAG & retrieval-augmented generation across modalities."
-  location: "Rome, Italy"
+  bio: "PhD student in Data Science at Sapienza University of Rome · Applied Scientist Intern at Amazon. Graph Neural Networks, GraphRAG & retrieval-augmented generation across modalities."
+  location: "Madrid, Spain · Rome, Italy"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
@@ -76,6 +76,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - serve.sh
+  - videos
   - vendor
   - .bundle
   - .jekyll-cache

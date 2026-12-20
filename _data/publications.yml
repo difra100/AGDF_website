@@ -2,30 +2,50 @@
 #  Publications. To add a paper, copy an entry and edit it.
 #  "type" must be one of: conference, workshop, journal, preprint
 #  Your name is highlighted automatically.
+#  "project" (optional) links the paper to its portfolio page.
 # =============================================================================
+
+- type: conference
+  venue: "ICLR 2027"
+  year: 2027
+  title: "On the Token Collapse Phenomenon in Textual Graph Soft Prompting"
+  authors: "Andrea Giuseppe Di Francesco, Rishabh Jain, Franco Maria Nardini, Nicola Tonellotto, Pietro Liò, Fabrizio Silvestri"
+  project: /portfolio/token-collapse/
+  links:
+    - name: "arXiv:2610.31572"
+      url: "https://arxiv.org/abs/2610.31572"
+    - name: "Code"
+      url: "https://github.com/difra100/Token_Collapse_KGQA"
 
 - type: conference
   venue: "NeurIPS 2026"
   year: 2026
   title: "Differentiable Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation"
-  authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Rishabh Jain"
+  authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Rishabh Jain, Pietro Liò"
+  project: /portfolio/pt-rag/
   links:
     - name: "arXiv:2603.07233"
       url: "https://arxiv.org/abs/2603.07233v3"
+    - name: "Code"
+      url: "https://github.com/difra100/PT-RAG_NIPS"
 
 - type: conference
   venue: "AIxIA 2026"
   year: 2026
   title: "Cross-Document Neural Re-Ranking via Query-Induced Subgraphs"
+  project: /portfolio/graph-neural-reranking/
   authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
   links:
     - name: "arXiv:2406.11720"
       url: "https://arxiv.org/abs/2406.11720"
+    - name: "Code"
+      url: "https://github.com/difra100/Graph-Neural-Re-Ranking-via-Corpus-Graph"
 
 - type: conference
   venue: "IJCNN 2025"
   year: 2025
   title: "Link Prediction with Physics-Inspired Graph Neural Networks"
+  project: /portfolio/link-prediction-pignn/
   authors: "Andrea Giuseppe Di Francesco, Francesco Caso, Maria Sofia Bucarelli, Fabrizio Silvestri"
   links:
     - name: "arXiv:2402.14802"
@@ -37,6 +57,7 @@
   venue: "IJCNN 2025"
   year: 2025
   title: "GATSY: Graph Attention Network for Music Artist Similarity"
+  project: /portfolio/gatsy/
   authors: "Andrea Giuseppe Di Francesco, Giuliano Giampietro, Indro Spinelli, Danilo Comminiello"
   links:
     - name: "arXiv:2311.00635"
@@ -57,31 +78,30 @@
   venue: "ICLR 2026 Gen² Workshop"
   year: 2026
   title: "Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation"
+  project: /portfolio/pt-rag/
   authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Pietro Liò"
   links:
     - name: "arXiv:2603.07233"
       url: "https://arxiv.org/abs/2603.07233v1"
+    - name: "Code"
+      url: "https://github.com/difra100/PT-RAG_ICLR"
 
 - type: workshop
   venue: "ICLR 2026 Gen² Workshop"
   year: 2026
   title: "A Standardized Framework for Evaluating Gene Expression Generative Models"
+  project: /portfolio/gge/
   authors: "Andrea Rubbi, Andrea Giuseppe Di Francesco, Mohammad Lotfollahi, Pietro Liò"
   links:
     - name: "arXiv:2603.11244"
       url: "https://arxiv.org/abs/2603.11244"
-
-- type: preprint
-  year: 2026
-  title: "On the Token Collapse Phenomenon in Textual Graph Soft Prompting"
-  authors: "Andrea Giuseppe Di Francesco, Rishabh Jain, Franco Maria Nardini, Nicola Tonellotto, Pietro Liò, Fabrizio Silvestri"
-  links:
-    - name: "arXiv:2610.31572"
-      url: "https://arxiv.org/abs/2610.31572"
+    - name: "Code"
+      url: "https://github.com/AndreaRubbi/GGE"
 
 - type: preprint
   year: 2025
   title: "Early-Exit Graph Neural Networks"
+  project: /portfolio/early-exit-gnn/
   authors: "Andrea Giuseppe Di Francesco, Maria Sofia Bucarelli, Franco Maria Nardini, Raffaele Perego, Nicola Tonellotto, Fabrizio Silvestri"
   links:
     - name: "arXiv:2505.18088"
@@ -89,7 +109,8 @@
 
 - type: preprint
   year: 2024
-  title: "Robustness of Graph Classification: Failure Modes, Causes, and Noise-Resistant Loss in Graph Neural Networks"
+  title: "Energy-Guided Smoothness to Improve Robustness in Graph Classification"
+  project: /portfolio/energy-guided-robustness/
   authors: "Farooq Ahmad Wani, Maria Sofia Bucarelli, Andrea Giuseppe Di Francesco, Oleksandr Pryymak, Fabrizio Silvestri"
   links:
     - name: "arXiv:2412.08419"

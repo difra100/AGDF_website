@@ -1,12 +1,32 @@
 ---
-title: "Link Prediction with Physics-Inspired GNNs"
-order: 2
-excerpt: "GRAFF-LP: gradient-flow GNNs with a novel edge-gradient readout for link prediction on heterophilic graphs. IJCNN 2025."
+title: "Link Prediction with Physics-Inspired Graph Neural Networks"
+permalink: /portfolio/link-prediction-pignn/
+date: 2024-02-22
+venue: "IJCNN 2025"
+role: "First author"
+topics: [GNNs, Link prediction, Heterophily]
+authors: "Andrea Giuseppe Di Francesco, Francesco Caso, Maria Sofia Bucarelli, Fabrizio Silvestri"
+excerpt: "GRAFF-LP: gradient-flow GNNs with a novel edge-gradient readout for link prediction on heterophilic graphs."
 header:
   teaser: /assets/images/portfolio/graff-lp-auc.png
+links:
+  - name: "Paper (arXiv)"
+    url: "https://arxiv.org/abs/2402.14802"
+    icon: "ai ai-arxiv"
+  - name: "Code"
+    url: "https://github.com/difra100/Link_Prediction_with_PIGNN_IJCNN"
+    icon: "fab fa-github"
 ---
 
-[arXiv · IJCNN 2025](https://arxiv.org/abs/2402.14802){: .btn .btn--primary} [GitHub](https://github.com/difra100/Link_Prediction_with_PIGNN_IJCNN){: .btn .btn--inverse}
+{% include project-header.html %}
+
+<div class="tldr"><b>TL;DR</b>Treat GNN layers as a physical gradient flow and read links out from <em>edge gradients</em>: connected nodes that differ (heterophily) are no longer forced to look alike.</div>
+
+<div class="stat-row">
+  <div class="stat"><div class="stat__num">3 / 4</div><div class="stat__label">heterophilic datasets where it beats all baselines</div></div>
+  <div class="stat"><div class="stat__num">+12.4%</div><div class="stat__label">over subgraph methods (ELPH, NCNC)</div></div>
+  <div class="stat"><div class="stat__num">+65.5%</div><div class="stat__label">on the new edge-gradient separation metric</div></div>
+</div>
 
 ## The challenge: the heterophily gap
 
@@ -20,8 +40,8 @@ I developed **GRAFF-LP**, a framework that treats GNN layers as a discretization
 - **Gradient-based readout:** I introduced a novel readout function based on **edge gradients** rather than raw node features. Unlike the standard Hadamard product, this function directly quantifies the "potential" of a query link, allowing the model to explicitly learn to separate existing edges from non-existing ones based on their gradient dynamics.
 
 <figure class="half">
-  <img src="/assets/images/portfolio/graff-lp-gradients-minesweeper.png" alt="Edge gradient distribution on minesweeper">
-  <img src="/assets/images/portfolio/graff-lp-gradients-questions.png" alt="Edge gradient distribution on questions">
+  <img src="{{ '/assets/images/portfolio/graff-lp-gradients-minesweeper.png' | relative_url }}" alt="Edge gradient distribution on minesweeper">
+  <img src="{{ '/assets/images/portfolio/graff-lp-gradients-questions.png' | relative_url }}" alt="Edge gradient distribution on questions">
   <figcaption>GRAFF-LP progressively separates the gradients of positive and negative edges across layers.</figcaption>
 </figure>
 
@@ -32,4 +52,6 @@ I developed **GRAFF-LP**, a framework that treats GNN layers as a discretization
 - **Universal improvement:** the proposed readout function improved the performance of other baseline models as well, showing it captures fundamental signal properties that standard readouts miss.
 - **Efficiency:** achieved these results while remaining the **lightest model in its class**, with constant parameter complexity regardless of depth via weight sharing.
 
-![AUC comparison](/assets/images/portfolio/graff-lp-auc.png){: .align-center style="max-width: 520px"}
+![AUC comparison]({{ '/assets/images/portfolio/graff-lp-auc.png' | relative_url }}){: .align-center style="max-width: 520px"}
+
+Presented at **IJCNN 2025** in Rome ([news]({{ '/news/2025/06/ijcnn-2025/' | relative_url }})).

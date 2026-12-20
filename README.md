@@ -14,7 +14,9 @@ Built with [Jekyll](https://jekyllrb.com/) and the [Minimal Mistakes](https://mm
 | Portfolio projects (one file per project) | `_portfolio/*.md` |
 | Teaching, Contacts, News & Publications pages | `_pages/` |
 | Images | `assets/images/` |
-| Custom colors & styles | `assets/css/main.scss` |
+| Colors (dark-red palette at the top) & styles | `assets/css/main.scss` |
+| Logo (SVG) | `assets/images/agdf-logo.svg`, `agdf-mark.svg` |
+| Project videos | `assets/videos/` |
 
 ## Common updates
 
@@ -31,7 +33,9 @@ Text of the news. ![a photo](/assets/images/news/photo.jpg)
 
 **Add a paper:** copy an entry in `_data/publications.yml` and edit it (`type`: conference, workshop, journal or preprint).
 
-**Add a project:** copy a file in `_portfolio/` and change `title`, `order`, `excerpt`, `header.teaser` and the text.
+**Add a project:** copy a file in `_portfolio/` and edit the front matter (`title`, `permalink`, `date`, `venue`, `role`, `links`, `header.teaser`) and the text. Projects are sorted by `date` and grouped by year automatically. Add `video: true` and `{% include project-video.html src="/assets/videos/x.mp4" poster="/assets/images/x.jpg" %}` for a video.
+
+**Links & images inside pages:** the site lives under `/AGDF_website`, so write internal paths as `{{ '/assets/images/photo.jpg' | relative_url }}` (front-matter fields like `teaser` handle this by themselves).
 
 ## Preview locally
 
@@ -41,4 +45,4 @@ Text of the news. ![a photo](/assets/images/news/photo.jpg)
 
 ## Publish
 
-Commit and push to `main`: GitHub Pages rebuilds the site in about a minute.
+Commit and push to `main`: GitHub Pages rebuilds the site in about a minute. Live at https://difra100.github.io/AGDF_website/

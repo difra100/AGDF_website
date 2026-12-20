@@ -1,12 +1,32 @@
 ---
 title: "GATSY: Music Artist Similarity with Graph Attention Networks"
-order: 3
-excerpt: "Learning artist similarity from graph structure alone, robust to missing hand-crafted features. IJCNN 2025."
+permalink: /portfolio/gatsy/
+date: 2023-11-01
+venue: "IJCNN 2025"
+role: "First author"
+topics: [GNNs, Recommender systems, Music]
+authors: "Andrea Giuseppe Di Francesco, Giuliano Giampietro, Indro Spinelli, Danilo Comminiello"
+excerpt: "Learning artist similarity from graph structure alone with graph attention, robust to missing hand-crafted audio features."
 header:
   teaser: /assets/images/portfolio/gatsy-ndcg.png
+links:
+  - name: "Paper (arXiv)"
+    url: "https://arxiv.org/abs/2311.00635"
+    icon: "ai ai-arxiv"
+  - name: "Code"
+    url: "https://github.com/difra100/GATSY-Music_Artist_Similarity"
+    icon: "fab fa-github"
 ---
 
-[arXiv · IJCNN 2025](https://arxiv.org/abs/2311.00635){: .btn .btn--primary} [GitHub](https://github.com/difra100/GATSY-Music_Artist_Similarity){: .btn .btn--inverse}
+{% include project-header.html %}
+
+<div class="tldr"><b>TL;DR</b>A graph-attention recommender that learns which artists are similar from how they are connected, keeping most of its accuracy even without expensive audio features.</div>
+
+<div class="stat-row">
+  <div class="stat"><div class="stat__num">0.566</div><div class="stat__label">nDCG (vs 0.502 best baseline)</div></div>
+  <div class="stat"><div class="stat__num">−11%</div><div class="stat__label">drop without hand-crafted features (vs ~−75%)</div></div>
+  <div class="stat"><div class="stat__num">46%</div><div class="stat__label">fewer parameters than GraphSAGE</div></div>
+</div>
 
 ## The challenge: subjectivity & data scarcity
 
@@ -19,8 +39,8 @@ I introduced **GATSY**, a GNN framework designed to learn artist similarities by
 - **Attention mechanism:** by leveraging multi-head attention, GATSY learns to weigh neighbor importance dynamically. This allows it to navigate heterophilic connections (where similar artists have different labels/music genres) more effectively than standard message passing.
 
 <figure class="half">
-  <img src="/assets/images/portfolio/gatsy-attention.png" alt="Attention-based aggregation in GATSY">
-  <img src="/assets/images/portfolio/gatsy-tsne.png" alt="t-SNE of artist embeddings">
+  <img src="{{ '/assets/images/portfolio/gatsy-attention.png' | relative_url }}" alt="Attention-based aggregation in GATSY" style="background:#fff">
+  <img src="{{ '/assets/images/portfolio/gatsy-tsne.png' | relative_url }}" alt="t-SNE of artist embeddings" style="background:#fff">
   <figcaption>Left: attention-weighted neighbour aggregation. Right: t-SNE of the learned artist embeddings.</figcaption>
 </figure>
 
@@ -32,4 +52,6 @@ I introduced **GATSY**, a GNN framework designed to learn artist similarities by
 - **Efficiency:** achieved these results while using **46% fewer parameters** than competing architectures like GraphSAGE.
 - **Recommender system:** we show how GATSY can be used as a recommender system and how to easily include new artists in the graph without degrading recommendation quality.
 
-![nDCG with random vs. hand-crafted features](/assets/images/portfolio/gatsy-ndcg.png){: .align-center style="max-width: 520px"}
+![nDCG with random vs. hand-crafted features]({{ '/assets/images/portfolio/gatsy-ndcg.png' | relative_url }}){: .align-center style="max-width: 520px"}
+
+Presented at **IJCNN 2025** in Rome ([news]({{ '/news/2025/06/ijcnn-2025/' | relative_url }})).

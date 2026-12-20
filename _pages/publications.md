@@ -19,7 +19,7 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
     {% if p.venue %}<span class="pub__venue">{{ p.venue }}</span>{% else %}<span class="pub__venue pub__venue--pre">Preprint {{ p.year }}</span>{% endif %}
     <div class="pub__title">{{ p.title }}</div>
     <div class="pub__authors">{{ p.authors | replace: me, "<strong>Andrea Giuseppe Di Francesco</strong>" }}</div>
-    <div class="pub__links">{% for l in p.links %}<a class="btn btn--small btn--inverse" href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</div>
+    <div class="pub__links">{% if p.project %}<a class="btn btn--small btn--primary" href="{{ p.project | relative_url }}">Project page</a> {% endif %}{% for l in p.links %}<a class="btn btn--small btn--inverse" href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</div>
   </li>
   {% endfor %}
 </ul>
