@@ -1,7 +1,5 @@
 # Top navigation bar. Add/remove/reorder entries here.
 main:
-  - title: "About"
-    url: /
   - title: "News"
     url: /news/
   - title: "Publications"
