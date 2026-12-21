@@ -11,7 +11,7 @@ header:
       url: "/publications/"
     - label: "Portfolio"
       url: "/portfolio/"
-excerpt: '<span class="hero-kicker">Research</span><span class="hero-topics"><span>Graph Neural Networks</span><span>GraphRAG &amp; multi-hop reasoning</span><span>Retrieval-Augmented Generation</span><span>Knowledge injection across modalities</span></span>'
+excerpt: '<span class="hero-kicker">Andrea Giuseppe Di Francesco</span><span class="hero-topics"><span>Graph Neural Networks</span><span>GraphRAG &amp; multi-hop reasoning</span><span>Retrieval-Augmented Generation</span><span>Knowledge injection across modalities</span></span>'
 ---
 
 <div class="now-box">
@@ -25,8 +25,6 @@ I am a third-year **Ph.D. student in Data Science** at [Sapienza University of R
 
 
 ## Research
-
-My Ph.D. is a journey from *how to design* GNNs to *where they really matter*.
 
 <div class="story">
   <div class="story__step">
@@ -55,27 +53,23 @@ My Ph.D. is a journey from *how to design* GNNs to *where they really matter*.
   </div>
 </div>
 
-## Career
+## Experience
 
-<div class="career">
-  <div class="career__col">
-    <h3 class="career__head">Experience</h3>
-    <ul class="career__list">
-      <li><b>Applied Scientist Intern</b><span>Amazon, Madrid</span><em>2026 – now</em></li>
-      <li><b>Research Associate</b><span><a href="https://hpc.isti.cnr.it/">HPC Lab</a>, ISTI-CNR, Pisa</span><em>2023 – now</em></li>
-      <li><b>Visiting Ph.D. Student</b><span><a href="https://www.cst.cam.ac.uk/">University of Cambridge</a></span><em>2025 – 2026</em></li>
-      <li><b>Teaching Assistant</b><span>Geometric Deep Learning, Cambridge</span><em>2026</em></li>
-    </ul>
-  </div>
-  <div class="career__col">
-    <h3 class="career__head">Education</h3>
-    <ul class="career__list">
-      <li><b>Ph.D. in Data Science</b><span>Sapienza University of Rome</span><em>2023 – now</em></li>
-      <li><b>M.Sc. in AI and Robotics</b><span>Sapienza · 110/110 cum laude</span><em>2021 – 2023</em></li>
-      <li><b>B.Sc. in Management Engineering</b><span>Sapienza · 110/110 cum laude</span><em>2018 – 2021</em></li>
-    </ul>
-  </div>
-</div>
+<ul class="cv-list">
+  <li><span class="cv-when">Nov 2026 – now</span><span class="cv-what"><strong>Applied Scientist Intern</strong>, Amazon — Madrid, Spain<small>Amazon Books Science team</small></span></li>
+  <li><span class="cv-when">Jan – Apr 2026</span><span class="cv-what"><strong>Teaching Assistant</strong>, Geometric Deep Learning (L65) — University of Cambridge<small>Prof. <a href="https://www.cl.cam.ac.uk/~pl219/">Pietro Liò</a> &amp; Dr. <a href="https://petar-v.com/">Petar Veličković</a></small></span></li>
+  <li><span class="cv-when">Jun 2025 – Apr 2026</span><span class="cv-what"><strong>Visiting Ph.D. Student</strong>, <a href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology</a> — University of Cambridge<small>Prof. Pietro Liò's group · GraphRAG, GNNs, single-cell perturbation modelling</small></span></li>
+  <li><span class="cv-when">Dec 2023 – now</span><span class="cv-what"><strong>Research Associate</strong>, <a href="https://hpc.isti.cnr.it/">HPC Lab</a> — <a href="https://www.isti.cnr.it/">ISTI-CNR</a>, Pisa<small>Under the supervision of Dr. <a href="https://hpc.isti.cnr.it/~nardini/">Franco Maria Nardini</a></small></span></li>
+  <li><span class="cv-when">2024 – 2025</span><span class="cv-what"><strong>Teaching Assistant</strong>, Laboratory of Computer Science — Sapienza University of Rome</span></li>
+</ul>
+
+## Education
+
+<ul class="cv-list">
+  <li><span class="cv-when">2023 – now</span><span class="cv-what"><strong>Ph.D. in Data Science</strong> — Sapienza University of Rome<small>Supervisors: Prof. Fabrizio Silvestri &amp; Dr. Franco Maria Nardini (ISTI-CNR)</small></span></li>
+  <li><span class="cv-when">2021 – 2023</span><span class="cv-what"><strong>M.Sc. in Artificial Intelligence and Robotics</strong> — Sapienza University of Rome<small>110/110 cum laude · Honours Programme</small></span></li>
+  <li><span class="cv-when">2018 – 2021</span><span class="cv-what"><strong>B.Sc. in Management Engineering</strong> — Sapienza University of Rome<small>110/110 cum laude</small></span></li>
+</ul>
 
 [Full CV (PDF)]({{ '/assets/files/CV_Andrea_Giuseppe_Di_Francesco.pdf' | relative_url }}){: .btn .btn--primary} [One-page résumé (PDF)]({{ '/assets/files/Resume_Andrea_Giuseppe_Di_Francesco.pdf' | relative_url }}){: .btn .btn--inverse} <small>Updated December 2026</small>
 

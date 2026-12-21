@@ -265,16 +265,10 @@ figcaption { color: $muted; }
   background: rgba($ink, .65); color: $snow; font-weight: 700; font-size: 1.05em; }
 @media (max-width: 600px) { .photo-strip__item { width: 68px; height: 68px; } }
 
-/* Home: compact two-column career block (details live in the CV PDF) */
-.career { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4em; margin-bottom: 1em; }
-.career__head { margin: 0 0 .5em !important; font-size: .75em !important; letter-spacing: .14em; text-transform: uppercase; color: $scarlet !important; border: 0 !important; }
-.career__list { list-style: none; margin: 0; padding: 0;
-  li { display: grid; grid-template-columns: 1fr auto; column-gap: .8em; padding: .5em 0; border-bottom: 1px solid $border-color; font-size: .85em; line-height: 1.35; }
-  b { grid-column: 1; color: $snow; font-weight: 600; }
-  span { grid-column: 1; color: $muted; font-size: .9em; }
-  em { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; color: $muted; font-size: .82em; white-space: nowrap; } }
-@media (max-width: 760px) { .career { grid-template-columns: 1fr; } }
-
 /* Tighter top menu so every entry fits without the ☰ overflow button on laptop screens */
 .greedy-nav .visible-links a { margin: 0 .55rem; font-size: .92em; }
 .greedy-nav .visible-links li:last-child a { margin-right: 0; }
+
+/* Masthead: logo only (the name is in the home banner and in the sidebar) */
+.masthead .site-title { display: none; }
+.masthead .site-logo { margin-right: auto; }
