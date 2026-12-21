@@ -27,7 +27,7 @@ links:
 
 {% include project-video.html src="/assets/videos/pt-rag.mp4" poster="/assets/images/portfolio/pt-rag-title.jpg" %}
 
-<div class="tldr"><b>TL;DR</b>RAG beyond text: to predict how a cell responds to knocking out a gene, retrieve related perturbations, but <em>learn</em> which ones are relevant for that specific cell type. Naive retrieval hurts; learned, cell-aware retrieval helps.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>To predict how a cell responds to a gene perturbation, extra knowledge about related perturbations should help, but naive retrieval actually <em>hurts</em> (Pearson on DEGs drops from 0.62 to 0.40).</p><p><span class="tldr__k">Idea</span>PT-RAG, the first differentiable RAG for this task: it <em>learns</em>, end-to-end, which perturbations to retrieve for the specific cell state.</p><p><span class="tldr__k">Result</span>−10.7% Wasserstein-2 distance over the same generator without retrieval, and it improves two different generator backbones.</p></div>
 
 <div class="stat-row">
   <div class="stat"><div class="stat__num">−10.7%</div><div class="stat__label">Wasserstein-2 distance vs. the same generator without retrieval</div></div>

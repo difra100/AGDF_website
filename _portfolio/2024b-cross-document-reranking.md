@@ -6,7 +6,7 @@ venue: "AIxIA 2026"
 role: "First author"
 topics: [Information retrieval, GNNs, Re-ranking]
 authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
-excerpt: "GNRR: re-ranking documents with GNNs over a sparse query-induced corpus subgraph, capturing cross-document signals at linear cost."
+excerpt: "Retrieved documents are not independent: a GNN re-ranks them over a sparse query-induced graph, at linear cost."
 header:
   teaser: /assets/images/portfolio/gnrr-pipeline.png
 links:
@@ -20,7 +20,7 @@ links:
 
 {% include project-header.html %}
 
-<div class="tldr"><b>TL;DR</b>Documents retrieved for the same query are not independent. GNRR lets them "talk" through a sparse corpus graph, improving ranking on hard queries where dense self-attention re-rankers actually get worse.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Re-rankers score each retrieved document in isolation, even though documents retrieved for the same query support or contradict each other.</p><p><span class="tldr__k">Idea</span>Connect the candidates into a sparse, query-induced graph and let a GNN re-rank them using their neighbours, at linear cost.</p><p><span class="tldr__k">Result</span>+5.2% AP on hard queries (TREC-DLHard), where dense self-attention re-rankers actually get worse.</p></div>
 
 <div class="stat-row">
   <div class="stat"><div class="stat__num">+5.2%</div><div class="stat__label">relative AP over TCT-ColBERT on TREC-DLHard</div></div>

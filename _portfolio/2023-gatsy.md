@@ -20,7 +20,7 @@ links:
 
 {% include project-header.html %}
 
-<div class="tldr"><b>TL;DR</b>A graph-attention recommender that learns which artists are similar from how they are connected, keeping most of its accuracy even without expensive audio features.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Music recommenders usually need rich, hand-crafted audio features for every artist, and those are expensive and often missing.</p><p><span class="tldr__k">Idea</span>Learn artist similarity from the <em>graph</em> of related artists with graph attention, so structure carries the signal.</p><p><span class="tldr__k">Result</span>Best nDCG (0.566 vs 0.502) with 46% fewer parameters than GraphSAGE, and only an 11% drop when the hand-crafted features are removed.</p></div>
 
 <div class="stat-row">
   <div class="stat"><div class="stat__num">0.566</div><div class="stat__label">nDCG (vs 0.502 best baseline)</div></div>

@@ -16,7 +16,7 @@ links:
 
 {% include project-header.html %}
 
-<div class="tldr"><b>TL;DR</b>GNNs are robust to label noise <em>because</em> they are smooth. Make that smoothness explicit and they become more robust, at no cost on clean data.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>GNNs are surprisingly robust to noisy labels, but nobody knew <em>why</em>.</p><p><span class="tldr__k">Idea</span>Robustness comes from smoothness, measured by the Dirichlet energy of the learned representations; we make it an explicit training objective.</p><p><span class="tldr__k">Result</span>Two smoothness-promoting strategies that make GNNs more robust to label noise, at no cost on clean data.</p></div>
 
 ## The question
 

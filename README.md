@@ -46,3 +46,14 @@ Text of the news. ![a photo]({{ '/assets/images/news/photo.jpg' | relative_url }
 ## Publish
 
 Commit and push to `main`: GitHub Pages rebuilds the site in about a minute. Live at https://difra100.github.io/AGDF_website/
+
+## Updating the CV
+
+The CV sources live in `myCV/A_Customised_CurVe_CV/` (git-ignored: they contain private details).
+
+- `cv-llt.tex` → full CV, `cv-one-page-MLE_CV.tex` → one-page résumé.
+- Edit the `.tex` files (or `own-bib.bib` for papers), then run `./build_cv.sh`.
+  It compiles both and writes `assets/files/CV_Andrea_Giuseppe_Di_Francesco.pdf` and
+  `assets/files/Resume_Andrea_Giuseppe_Di_Francesco.pdf`, which the website links to.
+  The web PDFs hide the phone number (`\webversion`).
+- Commit and push the two PDFs.

@@ -7,7 +7,7 @@ role: "First author"
 video: true
 topics: [GraphRAG, LLMs, GNNs, Alignment]
 authors: "Andrea Giuseppe Di Francesco, Rishabh Jain, Franco Maria Nardini, Nicola Tonellotto, Pietro Liò, Fabrizio Silvestri"
-excerpt: "Graph soft prompts in G-Retriever collapse to nearly the same token for every input. We show what that token really does, and a two-stage fix that keeps graph tokens informative."
+excerpt: "The graph token fed to the LLM is nearly identical for every question: graph-LLM alignment must be measured, not assumed from accuracy."
 header:
   teaser: /assets/images/portfolio/token-collapse-title.jpg
 teaser_style: dark
@@ -24,7 +24,7 @@ links:
 
 {% include project-video.html src="/assets/videos/token-collapse.mp4" poster="/assets/images/portfolio/token-collapse-title.jpg" %}
 
-<div class="tldr"><b>TL;DR</b>Test graph-token alignment; don't infer it from task accuracy. In graph soft prompting, the "graph token" becomes almost identical for every question, and a learned constant that never sees the graph works just as well.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Graph soft prompting (e.g. G-Retriever) feeds a graph to an LLM as a learned "graph token". Good QA accuracy is taken as proof that the LLM uses the graph.</p><p><span class="tldr__k">Idea</span>Measure the graph tokens directly. They collapse: almost the same token for every question (cosine 0.996), and a learned constant that never sees the graph works just as well.</p><p><span class="tldr__k">Result</span>Alignment must be tested, not inferred from accuracy. Our two-stage pipeline keeps graph tokens informative (cosine 0.142).</p></div>
 
 <div class="stat-row">
   <div class="stat"><div class="stat__num">0.996</div><div class="stat__label">cosine similarity between graph tokens of different inputs (G-Retriever)</div></div>

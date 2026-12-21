@@ -94,19 +94,35 @@ figcaption { color: $muted; }
 /* ============================================================
    Home hero with animated graph network
    ============================================================ */
-.home-page .page__hero--overlay { position: relative; overflow: hidden; padding: 5.5em 0 4.5em;
+.home-page .page__hero--overlay { position: relative; overflow: hidden; padding: 6em 0 5em;
   background: radial-gradient(ellipse at 50% 45%, rgba($blood, .55) 0%, $ink 70%) !important;
   border-bottom: 1px solid rgba($crimson, .35);
   .wrapper { position: relative; z-index: 2; text-align: center; }
-  .page__title { color: $snow; font-size: 2.2em; text-shadow: 0 2px 30px rgba(0,0,0,.8);
-    &::before { content: ""; display: block; height: 130px; margin: 0 auto .7em; max-width: 520px;
-      background: url("{{ '/assets/images/agdf-logo.svg' | relative_url }}") center / contain no-repeat;
-      filter: drop-shadow(0 0 18px rgba($ruby, .45)); } }
-  .page__lead { color: $muted; max-width: 720px; margin: .4em auto 1em; font-size: 1.05em; }
+  /* the name is already in the masthead and the sidebar: keep the h1 for screen readers / SEO only */
+  .page__title { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .page__lead { color: $snow; max-width: 820px; margin: 0 auto 1.3em; font-family: "Space Grotesk", sans-serif;
+    font-size: 1.75em; font-weight: 500; line-height: 1.3; letter-spacing: -.01em; text-shadow: 0 2px 30px rgba(0,0,0,.85);
+    .quote-mark { color: $scarlet; }
+    .quote-by { display: block; margin-top: .7em; font-family: "Inter", sans-serif; font-size: .5em; font-weight: 400;
+      letter-spacing: .12em; text-transform: uppercase; color: $muted; } }
   .btn { margin: .2em .3em; }
 }
 #hero-graph { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
-@media (max-width: 600px) { .home-page .page__hero--overlay .page__title::before { height: 80px; } }
+@media (max-width: 600px) { .home-page .page__hero--overlay .page__lead { font-size: 1.3em; } }
+
+/* Research-interest chips */
+.interests { display: flex; flex-wrap: wrap; gap: .45em; margin: .2em 0 1.2em; padding: 0; list-style: none;
+  li { margin: 0; padding: .25em .8em; border: 1px solid rgba($crimson, .55); border-radius: 999px; background: rgba($crimson, .12);
+    color: $fog; font-size: .78em; } }
+
+/* Research story (timeline of phases) */
+.story { border-left: 2px solid rgba($crimson, .5); margin: 1em 0 1.5em .4em; padding-left: 1.3em;
+  .story__step { position: relative; margin-bottom: 1.2em;
+    &::before { content: ""; position: absolute; left: calc(-1.3em - 7px); top: .45em; width: 12px; height: 12px; border-radius: 50%;
+      background: $scarlet; box-shadow: 0 0 10px rgba($scarlet, .7); }
+    .story__when { display: block; font-size: .72em; letter-spacing: .1em; text-transform: uppercase; color: $muted; }
+    .story__title { font-family: "Space Grotesk", sans-serif; font-weight: 600; color: $snow; }
+    p { margin: .25em 0 0; font-size: .92em; } } }
 
 /* Highlight box (current position) */
 .now-box { display: flex; gap: 1em; align-items: center; background: linear-gradient(135deg, rgba($crimson, .18), rgba($surface, .6));
@@ -217,3 +233,8 @@ figcaption { color: $muted; }
 
 /* Gallery / figures on dark */
 .page__content figure img, .page__content p > img { box-shadow: 0 4px 20px rgba(0,0,0,.5); }
+
+/* "The message" box on project pages: problem / idea / result */
+.tldr--msg { p { margin: .35em 0 0; font-size: .95em; }
+  .tldr__k { display: inline-block; min-width: 5.2em; margin-right: .5em; font-size: .72em; font-weight: 700; letter-spacing: .08em;
+    text-transform: uppercase; color: $scarlet; } }

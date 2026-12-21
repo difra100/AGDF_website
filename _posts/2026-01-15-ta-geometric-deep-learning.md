@@ -10,7 +10,3 @@ From January to March 2026, I am working as a TA for the [Geometric Deep Learnin
 
 ![Grids, Groups, Graphs, Geodesics & Gauges]({{ '/assets/images/news/gdl-course.png' | relative_url }})
 
-<figure class="half">
-  <img src="{{ '/assets/images/news/gdl-1.jpg' | relative_url }}" alt="Geometric Deep Learning course">
-  <img src="{{ '/assets/images/news/gdl-2.jpg' | relative_url }}" alt="Student project presentations, Geometric Deep Learning course">
-</figure>

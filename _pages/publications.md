@@ -1,9 +1,9 @@
 ---
-title: "Publications"
+title: "Selected Publications"
 permalink: /publications/
 ---
 
-You can also find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=tOcD-KkAAAAJ).
+A selection of my work. The full list is on [Google Scholar](https://scholar.google.com/citations?user=tOcD-KkAAAAJ).
 
 {% assign me = "Andrea Giuseppe Di Francesco" %}
 {% assign sections = "conference:Conferences,workshop:Workshops,journal:Journals,preprint:Preprints" | split: "," %}

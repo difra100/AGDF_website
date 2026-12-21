@@ -2,54 +2,78 @@
 title: "Early-Exit Graph Neural Networks"
 permalink: /portfolio/early-exit-gnn/
 date: 2025-05-23
-venue: "Preprint"
+venue: "Under review"
 role: "First author"
-topics: [GNNs, Efficiency, Long-range]
+topics: [GNNs, Adaptive depth, Long-range, Graph Neural ODEs]
 authors: "Andrea Giuseppe Di Francesco, Maria Sofia Bucarelli, Franco Maria Nardini, Raffaele Perego, Nicola Tonellotto, Fabrizio Silvestri"
-excerpt: "EEGNN: the first end-to-end differentiable framework that lets each node (or graph) halt inference the moment it is confident, on top of a stable SAS-GNN backbone."
+excerpt: "GNNs that decide, node by node, how deep to go, trained only on the task loss over a provably stable backbone."
 header:
-  teaser: /assets/images/portfolio/eegnn-architecture.png
+  teaser: /assets/images/portfolio/eegnn-sssp-exits.png
 links:
-  - name: "Paper (arXiv)"
+  - name: "Paper (arXiv, earlier version)"
     url: "https://arxiv.org/abs/2505.18088"
     icon: "ai ai-arxiv"
 ---
 
 {% include project-header.html %}
 
-<div class="tldr"><b>TL;DR</b>Not every node needs a deep GNN. EEGNNs learn, end-to-end, <em>when</em> each node can stop, on top of a symmetry-based backbone that stays stable at any depth.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>How deep should a GNN be? Too shallow and information never arrives; too deep and representations degrade, and the right depth differs for every node and task.</p><p><span class="tldr__k">Idea</span>Let each node (or graph) decide <em>when to stop</em>, with exit heads trained only on the task loss, on top of SAS-GNN, a provably stable backbone whose intermediate states stay informative at any depth.</p><p><span class="tldr__k">Result</span>The model goes deep when the task needs it and exits early when it doesn't: state-of-the-art on long-range shortest paths (MAE 0.065, over 100× better than the budget-driven early-exit baseline).</p></div>
 
 <div class="stat-row">
-  <div class="stat"><div class="stat__num">100×</div><div class="stat__label">fewer parameters than Co-GNN / Polynormer</div></div>
-  <div class="stat"><div class="stat__num">+4%</div><div class="stat__label">on heterophilic & long-range benchmarks</div></div>
-  <div class="stat"><div class="stat__num">O(1)</div><div class="stat__label">memory in depth</div></div>
+  <div class="stat"><div class="stat__num">0.065</div><div class="stat__label">MAE on ECHO <code>sssp</code>: best of all baselines (runner-up GRIT: 0.121)</div></div>
+  <div class="stat"><div class="stat__num">&gt;100×</div><div class="stat__label">lower error than APGCN, the budget-driven early-exit GNN</div></div>
+  <div class="stat"><div class="stat__num">O(1)</div><div class="stat__label">memory in depth, thanks to weight sharing</div></div>
 </div>
 
-![EEGNN architecture]({{ '/assets/images/portfolio/eegnn-architecture.png' | relative_url }})
+## Why depth is a delicate hyperparameter
 
-## The challenge: the "depth dilemma"
+In a message-passing GNN, the number of layers decides how far information travels. Too few layers and a node never hears from the nodes it needs (*under-reaching*). Too many and representations degrade: they become all alike (*over-smoothing*) or distant information gets compressed through bottlenecks (*over-squashing*). The right depth is unknown in advance, and it differs from one node, graph and task to another.
 
-Deep learning on graphs faces a difficult trade-off: shallow networks fail to capture long-range dependencies (*under-reaching*), while deep networks suffer from **over-smoothing** and **over-squashing**, or more generally vanishing gradients. Furthermore, fixed-depth architectures are inefficient: "easy" nodes simply do not require the same computational expense as "hard" nodes. Depth is a delicate hyperparameter.
+Early exits sound like the natural fix: let each input stop when it is confident. But they only work if the intermediate layers are still informative, and standard GNNs do not stay stable when they go deep, even with residual connections:
 
-## The solution: dynamic depth & stable dynamics
-
-I proposed **EEGNN**, the first end-to-end differentiable framework that allows nodes to halt inference the moment they are confident, at **node or graph level**.
-
-- **Smart exits:** I used a **Gumbel-Softmax** mechanism to let the network learn *when* to stop processing each node. Unlike existing early-exit models that rely on fixed heuristics, this allows the exit strategy to be learned end-to-end, based directly on the task loss.
-- **Stable backbone (SAS-GNN):** to ensure deep layers remain useful, I introduced the **Symmetric-Anti-Symmetric (SAS)** backbone. This ODE-inspired architecture uses symmetric weights to induce attraction/repulsion (preventing smoothing) and anti-symmetric weights to preserve energy (preventing squashing), giving stable intermediate representations that support safe early exits.
-
-<figure class="half">
-  <img src="{{ '/assets/images/portfolio/eegnn-depth.png' | relative_url }}" alt="Accuracy vs. number of layers">
-  <img src="{{ '/assets/images/portfolio/eegnn-exit-distribution.png' | relative_url }}" alt="Layer distribution of exited nodes">
-  <figcaption>Left: SAS-GNN stays stable as depth grows. Right: distribution of the layers at which nodes exit.</figcaption>
+<figure>
+  <img src="{{ '/assets/images/portfolio/eegnn-depth-stability.png' | relative_url }}" alt="Accuracy versus number of layers on Texas for classic MPNNs and SAS-GNN" style="max-width: 640px; background: #fff; border-radius: 8px">
+  <figcaption>Accuracy as depth grows on the heterophilic <code>Texas</code> graph. Classic MPNNs, with or without residual connections, degrade; SAS-GNN (dark blue) stays flat up to 50 layers.</figcaption>
 </figure>
 
-![Exit layers on Peptides-func and Peptides-struct]({{ '/assets/images/portfolio/eegnn-peptides-exits.png' | relative_url }}){: .align-center style="max-width: 560px"}
+## What I built
 
-## The impact
+1. **SAS-GNN, a stable backbone.** A weight-shared, ODE-inspired GNN that combines an **anti-symmetric** term (which keeps information from fading, so long-range signals survive) with a **symmetric** term (which lets neighbours attract *or* repel, so they don't collapse to the same vector under heterophily). I prove it is stable and non-dissipative while still inducing attraction and repulsion, so any layer can serve as a trustworthy exit point.
+2. **EEGNN, learned exits.** At every layer, a small confidence head decides for each node (or each graph) whether to *exit* or *continue*. It is trained with a Straight-Through Gumbel-Softmax **only on the task loss**: no budget penalty, no hand-tuned thresholds. The exit probability also scales the update step (*Neural Adaptive Step*), so an exited node simply stops changing.
 
-- **Efficiency:** drastically reduced inference latency and energy costs by adaptively processing easier inputs with fewer layers.
-- **Performance:** matched or outperformed complex attention-based and asynchronous models (up to **4% improvement**) on heterophilic and long-range benchmarks. Even when not beating the strongest baselines, EEGNNs consistently deliver favourable accuracy-efficiency trade-offs.
-- **Scalability:** achieved these results with constant memory usage and significantly fewer parameters (**100× less**) than state-of-the-art competitors like Co-GNN or Polynormer.
+The depth budget *L* becomes an upper bound instead of a hyperparameter to tune: set it high, and the model decides how much of it to use.
 
-I presented this work at the poster session of the **LOGML 2025** summer school at Imperial College London ([news]({{ '/news/2025/07/logml-summer-school/' | relative_url }})).
+## What we found
+
+**It goes deep when the task needs it.** On the long-range `sssp` task (shortest paths), APGCN, which is trained to save compute, stops after ~8 steps and fails. EEGNN keeps propagating (median 11 steps, up to 40) and reaches the best error of all models.
+
+<figure>
+  <img src="{{ '/assets/images/portfolio/eegnn-sssp-exits.png' | relative_url }}" alt="Exit step distributions of APGCN and EEGNN on sssp" style="max-width: 640px; background: #fff; border-radius: 8px">
+  <figcaption>Exit steps on <code>sssp</code> over four seeds: the budget-aware APGCN halts prematurely (MAE 6.73); EEGNN sustains deep propagation (MAE 0.065).</figcaption>
+</figure>
+
+**…and exits early when it doesn't.** On the same molecules, EEGNN learns different depths for different tasks: mostly two layers for `Peptides-func`, slightly deeper for `Peptides-struct`, in line with evidence that neither task really needs long-range propagation.
+
+<figure>
+  <img src="{{ '/assets/images/portfolio/eegnn-peptides-exits-v2.png' | relative_url }}" alt="Graph-level exit distributions on Peptides-func and Peptides-struct" style="max-width: 560px; background: #fff; border-radius: 8px">
+</figure>
+
+**The backbone matters.** Attaching the same exit heads to GCN, GAT or GraphSAGE gives erratic results as depth changes; on SAS-GNN they stay stable. On partial backbones (only the symmetric or only the anti-symmetric part), exits help on some datasets and hurt on others.
+
+<figure>
+  <img src="{{ '/assets/images/portfolio/eegnn-backbones.png' | relative_url }}" alt="Accuracy versus depth budget on Questions for early exits on different backbones" style="max-width: 560px; background: #fff; border-radius: 8px">
+  <figcaption>Early exits on classic backbones vs. EEGNN, as the depth budget grows (<code>Questions</code>).</figcaption>
+</figure>
+
+**Competitive across the board.** On the ECHO long-range benchmark, EEGNN is the best model on `sssp` and SAS-GNN is third on `ecc`; graph transformers remain stronger on `diam`, as expected from global attention. On heterophilic node classification, SAS-GNN is the best model on `Questions` (79.6) without dropout, normalisation or bias, and with an order of magnitude fewer parameters than graph transformers.
+
+<figure>
+  <img src="{{ '/assets/images/portfolio/eegnn-echo-table.png' | relative_url }}" alt="ECHO benchmark results" style="max-width: 640px; background: #fff; border-radius: 8px">
+  <figcaption>ECHO benchmark (lower is better). Red: best; blue: second; green: third.</figcaption>
+</figure>
+
+## Honest limits
+
+As a graph neural ODE, the backbone forgoes dropout and normalisation, which are what drive accuracy on some benchmarks (e.g. `Amazon Ratings`, `PascalVOC-SP`). An oracle analysis also shows that a better exit policy could unlock much more accuracy (e.g. 51.5 → 68.4 on `Amazon Ratings`): closing that gap is the next step.
+
+I first presented this work at the poster session of the **LOGML 2025** summer school at Imperial College London ([news]({{ '/news/2025/07/logml-summer-school/' | relative_url }})). The current version extends it with the ECHO long-range benchmark, OGB-scale experiments and a full theoretical analysis.

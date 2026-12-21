@@ -37,7 +37,7 @@ social:
 author:
   name: "Andrea Giuseppe Di Francesco"
   avatar: "/assets/images/profile.jpg"
-  bio: "PhD student in Data Science at Sapienza University of Rome · Applied Scientist Intern at Amazon. Graph Neural Networks, GraphRAG & retrieval-augmented generation across modalities."
+  bio: "Ph.D. student in Data Science, Sapienza University of Rome"
   location: "Madrid, Spain · Rome, Italy"
   links:
     - label: "Email"
@@ -54,7 +54,7 @@ author:
       url: "https://www.linkedin.com/in/andrea-giuseppe-di-francesco-a7782221a"
     - label: "Curriculum Vitae"
       icon: "fas fa-fw fa-file-pdf"
-      url: "https://drive.google.com/drive/folders/1bImMEvrSVf3ZzZsbmGYvh3yziEUYG09b?usp=sharing"
+      url: "https://difra100.github.io/AGDF_website/assets/files/CV_Andrea_Giuseppe_Di_Francesco.pdf"
 
 footer:
   links:
@@ -76,7 +76,9 @@ exclude:
   - Gemfile.lock
   - README.md
   - serve.sh
+  - build_cv.sh
   - videos
+  - myCV
   - vendor
   - .bundle
   - .jekyll-cache

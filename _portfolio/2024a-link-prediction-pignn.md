@@ -6,7 +6,7 @@ venue: "IJCNN 2025"
 role: "First author"
 topics: [GNNs, Link prediction, Heterophily]
 authors: "Andrea Giuseppe Di Francesco, Francesco Caso, Maria Sofia Bucarelli, Fabrizio Silvestri"
-excerpt: "GRAFF-LP: gradient-flow GNNs with a novel edge-gradient readout for link prediction on heterophilic graphs."
+excerpt: "Predicting links when connected nodes are different: GNNs as gradient flows that can attract or repel, with links read from edge gradients."
 header:
   teaser: /assets/images/portfolio/graff-lp-auc.png
 links:
@@ -20,7 +20,7 @@ links:
 
 {% include project-header.html %}
 
-<div class="tldr"><b>TL;DR</b>Treat GNN layers as a physical gradient flow and read links out from <em>edge gradients</em>: connected nodes that differ (heterophily) are no longer forced to look alike.</div>
+<div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>GNNs predict links well when connected nodes are similar (homophily), but fail when connected nodes are <em>different</em> (heterophily).</p><p><span class="tldr__k">Idea</span>Treat GNN layers as a physical gradient flow that can attract <em>or</em> repel neighbours, and read links out from the edge gradients.</p><p><span class="tldr__k">Result</span>A simple, constant-parameter model that beats far heavier subgraph methods (ELPH, NCNC) by up to 12.4% on heterophilic graphs.</p></div>
 
 <div class="stat-row">
   <div class="stat"><div class="stat__num">3 / 4</div><div class="stat__label">heterophilic datasets where it beats all baselines</div></div>
