@@ -1,6 +1,7 @@
 ---
 layout: single
-title: "Andrea Giuseppe Di Francesco"
+title: "Andrea Giuseppe Di Francesco · Ph.D. in Data Science, Graph Neural Networks & GraphRAG"
+description: "Andrea Giuseppe Di Francesco, Ph.D. student in Data Science at Sapienza University of Rome and Applied Scientist Intern at Amazon. Research on Graph Neural Networks, GraphRAG, multi-hop reasoning and retrieval-augmented generation."
 permalink: /
 author_profile: true
 classes: home-page
