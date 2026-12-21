@@ -35,7 +35,7 @@ Text of the news. ![a photo]({{ '/assets/images/news/photo.jpg' | relative_url }
 
 **Add a project:** copy a file in `_portfolio/` and edit the front matter (`title`, `permalink`, `date`, `venue`, `role`, `links`, `header.teaser`) and the text. Projects are sorted by `date` and grouped by year automatically. Add `video: true` and `{% include project-video.html src="/assets/videos/x.mp4" poster="/assets/images/x.jpg" %}` for a video.
 
-**Links & images inside pages:** the site lives under `/AGDF_website`, so write internal paths as `{{ '/assets/images/photo.jpg' | relative_url }}` (front-matter fields like `teaser` handle this by themselves).
+**Links & images inside pages:** always write internal paths as `{{ '/assets/images/photo.jpg' | relative_url }}` (front-matter fields like `teaser` handle this by themselves).
 
 ## Preview locally
 
@@ -45,7 +45,7 @@ Text of the news. ![a photo]({{ '/assets/images/news/photo.jpg' | relative_url }
 
 ## Publish
 
-Commit and push to `main`: GitHub Pages rebuilds the site in about a minute. Live at https://difra100.github.io/AGDF_website/
+Commit and push to `main`: GitHub Pages rebuilds the site in about a minute. Live at https://difra100.github.io/
 
 ## Updating the CV
 
@@ -55,5 +55,4 @@ The CV sources live in `myCV/A_Customised_CurVe_CV/` (git-ignored: they contain 
 - Edit the `.tex` files (or `own-bib.bib` for papers), then run `./build_cv.sh`.
   It compiles both and writes `assets/files/CV_Andrea_Giuseppe_Di_Francesco.pdf` and
   `assets/files/Resume_Andrea_Giuseppe_Di_Francesco.pdf`, which the website links to.
-  The web PDFs hide the phone number (`\webversion`).
 - Commit and push the two PDFs.

@@ -4,12 +4,10 @@ date: 2026-04-09
 tags: [talk]
 header:
   teaser: /assets/images/news/cambridge-talk-1.png
-gallery:
-  - url: /assets/images/news/cambridge-talk-1.png
-    image_path: /assets/images/news/cambridge-talk-1.png
+photos:
+  - src: /assets/images/news/cambridge-talk-1.png
     alt: "Graph Neural RAG talk, University of Cambridge"
-  - url: /assets/images/news/cambridge-talk-2.png
-    image_path: /assets/images/news/cambridge-talk-2.png
+  - src: /assets/images/news/cambridge-talk-2.png
     alt: "Graph Neural RAG talk, University of Cambridge"
 ---
 
@@ -22,5 +20,3 @@ I also propose how these limitations can be plausibly overcome, and the related 
 This was my first talk, and I am honored to have given it at such a prestigious university.
 
 [Slides and video](https://drive.google.com/drive/folders/1-iSYi5BosQXLz7sjYqvQtFQxzs83nxgx?usp=drive_link){: .btn .btn--primary}
-
-{% include gallery layout="half" %}

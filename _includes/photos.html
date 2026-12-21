@@ -1,0 +1,10 @@
+{% comment %} Full photo wall for a news post: rows of photos that keep their proportions; click to open the lightbox. {% endcomment %}
+{% if page.photos and page.photos.size > 0 %}
+<div class="photo-wall">
+  {% for ph in page.photos %}
+  <a class="photo-wall__item" href="{{ ph.src | relative_url }}" title="{{ ph.alt }}">
+    <img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy">
+  </a>
+  {% endfor %}
+</div>
+{% endif %}

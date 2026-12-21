@@ -11,7 +11,7 @@ header:
       url: "/publications/"
     - label: "Portfolio"
       url: "/portfolio/"
-excerpt: '<span class="quote-mark">“</span>Our intelligence is what makes us smarter, and AI is an extension of that quality.<span class="quote-mark">”</span><span class="quote-by">Yann LeCun</span>'
+excerpt: '<span class="hero-kicker">Research</span><span class="hero-topics"><span>Graph Neural Networks</span><span>GraphRAG &amp; multi-hop reasoning</span><span>Retrieval-Augmented Generation</span><span>Knowledge injection across modalities</span></span>'
 ---
 
 <div class="now-box">
@@ -21,15 +21,8 @@ excerpt: '<span class="quote-mark">“</span>Our intelligence is what makes us s
 
 ## About me
 
-I am a third-year **Ph.D. student in Data Science** at [Sapienza University of Rome](https://www.uniroma1.it/) ([DIAG](https://www.diag.uniroma1.it/)), supervised by Prof. [Fabrizio Silvestri](https://sites.google.com/diag.uniroma1.it/fabriziosilvestri/home) and Dr. Franco Maria Nardini ([ISTI-CNR](https://www.isti.cnr.it/), Pisa). I was a visiting Ph.D. student in Prof. Pietro Liò's group at the **University of Cambridge**.
+I am a third-year **Ph.D. student in Data Science** at [Sapienza University of Rome](https://www.uniroma1.it/) ([DIAG](https://www.diag.uniroma1.it/)), supervised by Prof. [Fabrizio Silvestri](https://sites.google.com/diag.uniroma1.it/fabriziosilvestri/home) and Dr. [Franco Maria Nardini](https://hpc.isti.cnr.it/~nardini/) ([HPC Lab](https://hpc.isti.cnr.it/), [ISTI-CNR](https://www.isti.cnr.it/), Pisa). I was a visiting Ph.D. student in Prof. [Pietro Liò](https://www.cl.cam.ac.uk/~pl219/)'s group at the **University of Cambridge**.
 
-<ul class="interests">
-  <li>Graph Neural Networks</li>
-  <li>GraphRAG</li>
-  <li>Retrieval-Augmented Generation</li>
-  <li>Graph–LLM alignment</li>
-  <li>Learned retrieval across modalities</li>
-</ul>
 
 ## Research
 
@@ -44,29 +37,31 @@ My Ph.D. is a journey from *how to design* GNNs to *where they really matter*.
   <div class="story__step">
     <span class="story__when">2025</span>
     <span class="story__title">The “GNN crisis”</span>
-    <p>Then the field showed that well-tuned classic GNNs match most specialised designs. So I changed the question: not “how do we build a better GNN?” but “where does relational structure make a difference that text-only LLM pipelines miss?”</p>
+    <p>A series of papers showed that well-tuned classic GNNs match most specialised architectures, on <a href="https://arxiv.org/abs/2406.08993">node-level</a> and <a href="https://arxiv.org/abs/2502.09263">graph-level</a> tasks, that our <a href="https://arxiv.org/abs/2502.14546">benchmarks</a> often fail to measure real progress, and that many <a href="https://arxiv.org/abs/2505.15547">common beliefs</a> about over-smoothing, over-squashing and heterophily need revisiting. This is what made me stop designing new architectures for their own sake.</p>
+    <p>Instead, I moved to problems where GNNs are actually needed: where the <strong>topology</strong> carries the answer and <strong>multi-hop reasoning</strong> cannot be captured by simple dense embeddings, and, more generally, to the question of <strong>how to inject external knowledge into other models</strong>.</p>
   </div>
-  <div class="story__step">
-    <span class="story__when">2025 – now</span>
-    <span class="story__title">GNNs for GraphRAG</span>
-    <p>Multi-hop question answering over knowledge graphs. Plugging GNNs into LLMs as graph encoders turned out to be fragile: graph tokens <a href="{{ '/portfolio/token-collapse/' | relative_url }}">collapse</a> to the same vector for every question (ICLR 2027). So I moved the GNN to what it does best, ranking and retrieving over the graph itself: <a href="{{ '/portfolio/graph-neural-reranking/' | relative_url }}">re-ranking documents</a> (AIxIA 2026) and retrieving the facts an LLM needs to answer.</p>
-  </div>
-  <div class="story__step">
-    <span class="story__when">2025 – now</span>
-    <span class="story__title">Learned retrieval beyond text</span>
-    <p>The same question, what external knowledge is relevant, exists in other modalities. In cellular biology, <a href="{{ '/portfolio/pt-rag/' | relative_url }}">PT-RAG</a> (NeurIPS 2026) learns which gene perturbations to retrieve through the prediction task itself.</p>
+  <div class="story__step story__step--fork">
+    <span class="story__when">2025 – now · two parallel lines</span>
+    <div class="story__fork">
+      <div class="story__branch">
+        <span class="story__title">GNNs for GraphRAG</span>
+        <p>Multi-hop question answering over knowledge graphs. Feeding GNN graph encoders to LLMs turned out to be fragile: graph tokens <a href="{{ '/portfolio/token-collapse/' | relative_url }}">collapse</a> to the same vector for every question (ICLR 2027). GNNs are instead effective at <a href="{{ '/portfolio/graph-neural-reranking/' | relative_url }}">re-ranking documents</a> through the graph that connects them (AIxIA 2026).</p>
+      </div>
+      <div class="story__branch">
+        <span class="story__title">Learned retrieval beyond text</span>
+        <p>Deciding which external knowledge is relevant is just as hard in other modalities. In cellular biology, <a href="{{ '/portfolio/pt-rag/' | relative_url }}">PT-RAG</a> (NeurIPS 2026) learns which gene perturbations to retrieve through the prediction task itself.</p>
+      </div>
+    </div>
   </div>
 </div>
-
-Next, I am looking at agentic graph retrieval and at better ways to align graph encoders with language models.
 
 ## Experience
 
 <ul class="cv-list">
   <li><span class="cv-when">Nov 2026 – now</span><span class="cv-what"><strong>Applied Scientist Intern</strong>, Amazon — Madrid, Spain<small>Amazon Books Science team</small></span></li>
-  <li><span class="cv-when">Jan – Apr 2026</span><span class="cv-what"><strong>Teaching Assistant</strong>, Geometric Deep Learning (L65) — University of Cambridge<small>Prof. Pietro Liò &amp; Dr. Petar Veličković</small></span></li>
-  <li><span class="cv-when">Jun 2025 – Apr 2026</span><span class="cv-what"><strong>Visiting Ph.D. Student</strong>, Computer Laboratory — University of Cambridge<small>Prof. Pietro Liò's group · GraphRAG, GNNs, single-cell perturbation modelling</small></span></li>
-  <li><span class="cv-when">Dec 2023 – now</span><span class="cv-what"><strong>Research Associate</strong> — ISTI-CNR, Pisa</span></li>
+  <li><span class="cv-when">Jan – Apr 2026</span><span class="cv-what"><strong>Teaching Assistant</strong>, Geometric Deep Learning (L65) — University of Cambridge<small>Prof. <a href="https://www.cl.cam.ac.uk/~pl219/">Pietro Liò</a> &amp; Dr. <a href="https://petar-v.com/">Petar Veličković</a></small></span></li>
+  <li><span class="cv-when">Jun 2025 – Apr 2026</span><span class="cv-what"><strong>Visiting Ph.D. Student</strong>, <a href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology</a> — University of Cambridge<small>Prof. Pietro Liò's group · GraphRAG, GNNs, single-cell perturbation modelling</small></span></li>
+  <li><span class="cv-when">Dec 2023 – now</span><span class="cv-what"><strong>Research Associate</strong>, <a href="https://hpc.isti.cnr.it/">HPC Lab</a> — <a href="https://www.isti.cnr.it/">ISTI-CNR</a>, Pisa<small>Under the supervision of Dr. <a href="https://hpc.isti.cnr.it/~nardini/">Franco Maria Nardini</a></small></span></li>
   <li><span class="cv-when">2024 – 2025</span><span class="cv-what"><strong>Teaching Assistant</strong>, Laboratory of Computer Science — Sapienza University of Rome</span></li>
 </ul>
 

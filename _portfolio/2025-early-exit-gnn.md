@@ -74,6 +74,6 @@ The depth budget *L* becomes an upper bound instead of a hyperparameter to tune:
 
 ## Honest limits
 
-As a graph neural ODE, the backbone forgoes dropout and normalisation, which are what drive accuracy on some benchmarks (e.g. `Amazon Ratings`, `PascalVOC-SP`). An oracle analysis also shows that a better exit policy could unlock much more accuracy (e.g. 51.5 → 68.4 on `Amazon Ratings`): closing that gap is the next step.
+As a graph neural ODE, the backbone forgoes dropout and normalisation, which are what drive accuracy on some benchmarks (e.g. `Amazon Ratings`, `PascalVOC-SP`). An oracle analysis also shows that a better exit policy could unlock much more accuracy (e.g. 51.5 → 68.4 on `Amazon Ratings`), which remains an open question.
 
 I first presented this work at the poster session of the **LOGML 2025** summer school at Imperial College London ([news]({{ '/news/2025/07/logml-summer-school/' | relative_url }})). The current version extends it with the ECHO long-range benchmark, OGB-scale experiments and a full theoretical analysis.

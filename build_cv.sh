@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Compile the CV sources in myCV/ and publish the PDFs on the website.
 #   ./build_cv.sh            -> builds both PDFs into assets/files/
-# The web versions are built with \webversion defined, which hides the phone number.
+# (\webversion is defined for the web builds: wrap anything in \ifdefined\webversion\else ... \fi to keep it out of the website PDFs.)
 # myCV/ itself is git-ignored (it contains private details); only the PDFs are committed.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
