@@ -4,7 +4,6 @@ permalink: /portfolio/graph-neural-reranking/
 date: 2024-06-17
 venue: "AIxIA 2026"
 role: "First author"
-topics: [Information retrieval, GNNs, Re-ranking]
 authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
 excerpt: "Retrieved documents are not independent: a GNN re-ranks them over a sparse query-induced graph, at linear cost."
 header:

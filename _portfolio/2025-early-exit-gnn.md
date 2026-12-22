@@ -4,7 +4,6 @@ permalink: /portfolio/early-exit-gnn/
 date: 2025-05-23
 venue: "Under review"
 role: "First author"
-topics: [GNNs, Adaptive depth, Long-range, Graph Neural ODEs]
 authors: "Andrea Giuseppe Di Francesco, Maria Sofia Bucarelli, Franco Maria Nardini, Raffaele Perego, Nicola Tonellotto, Fabrizio Silvestri"
 excerpt: "GNNs that decide, node by node, how deep to go, trained only on the task loss over a provably stable backbone."
 header:

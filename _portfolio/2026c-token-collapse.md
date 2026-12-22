@@ -5,7 +5,6 @@ date: 2026-10-22
 venue: "ICLR 2027"
 role: "First author"
 video: true
-topics: [GraphRAG, LLMs, GNNs, Alignment]
 authors: "Andrea Giuseppe Di Francesco, Rishabh Jain, Franco Maria Nardini, Nicola Tonellotto, Pietro Liò, Fabrizio Silvestri"
 excerpt: "The graph token fed to the LLM is nearly identical for every question: graph-LLM alignment must be measured, not assumed from accuracy."
 header:

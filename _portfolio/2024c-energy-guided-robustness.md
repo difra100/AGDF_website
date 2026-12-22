@@ -4,7 +4,6 @@ permalink: /portfolio/energy-guided-robustness/
 date: 2024-12-11
 venue: "Preprint"
 role: "Co-author"
-topics: [GNNs, Label noise, Robustness]
 authors: "Farooq Ahmad Wani, Maria Sofia Bucarelli, Andrea Giuseppe Di Francesco, Oleksandr Pryymak, Fabrizio Silvestri"
 excerpt: "Why do GNNs resist noisy labels? We link robustness to Dirichlet energy and propose two smoothness-promoting training strategies."
 teaser_style: none

@@ -4,7 +4,6 @@ permalink: /portfolio/link-prediction-pignn/
 date: 2024-02-22
 venue: "IJCNN 2025"
 role: "First author"
-topics: [GNNs, Link prediction, Heterophily]
 authors: "Andrea Giuseppe Di Francesco, Francesco Caso, Maria Sofia Bucarelli, Fabrizio Silvestri"
 excerpt: "Predicting links when connected nodes are different: GNNs as gradient flows that can attract or repel, with links read from edge gradients."
 header:

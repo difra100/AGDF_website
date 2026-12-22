@@ -4,7 +4,6 @@ permalink: /portfolio/gatsy/
 date: 2023-11-01
 venue: "IJCNN 2025"
 role: "First author"
-topics: [GNNs, Recommender systems, Music]
 authors: "Andrea Giuseppe Di Francesco, Giuliano Giampietro, Indro Spinelli, Danilo Comminiello"
 excerpt: "Learning artist similarity from graph structure alone with graph attention, robust to missing hand-crafted audio features."
 header:

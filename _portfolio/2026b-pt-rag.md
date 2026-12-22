@@ -5,7 +5,6 @@ date: 2026-03-07
 venue: "NeurIPS 2026"
 role: "First author"
 video: true
-topics: [RAG, Single-cell, Generative models]
 authors: "Andrea Giuseppe Di Francesco, Andrea Rubbi, Rishabh Jain, Pietro Liò"
 excerpt: "The first differentiable RAG for predicting how cells respond to gene perturbations: learning which related perturbations to retrieve, conditioned on the cell state."
 header:
